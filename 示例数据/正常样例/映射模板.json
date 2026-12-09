@@ -1,0 +1,6 @@
+{
+  "bills": {"bill_id": "账单编号", "tenant_id": "商户编号", "project": "项目", "fee_type": "费用类型", "period": "归属期", "due_date": "到期日", "amount": "金额", "disputed": "争议金额", "basis": "依据"},
+  "payments": {"payment_id": "流水编号", "date": "到账日期", "amount": "金额", "kind": "流水类型"},
+  "allocations": {"allocation_id": "核销编号", "payment_id": "流水编号", "bill_id": "账单编号", "date": "核销日期", "amount": "核销金额"},
+  "adjustments": {"adjustment_id": "调整编号", "bill_id": "账单编号", "date": "调整日期", "kind": "调整类型", "amount": "调整金额"}
+}

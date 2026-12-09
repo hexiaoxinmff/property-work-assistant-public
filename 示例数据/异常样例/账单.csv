@@ -1,0 +1,2 @@
+bill_id,tenant_id,project,fee_type,period,due_date,amount,disputed,basis
+X,TA,TEST-P,租金,2026-11,2026-11-30,1000,0,虚构异常样本

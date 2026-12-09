@@ -1,0 +1,5 @@
+allocation_id,payment_id,bill_id,date,amount
+A1,O1,O,2026-10-10,90000
+A2,O2,H,2026-10-11,10000
+A3,N1,N,2026-11-10,80000
+A4,N2,H,2026-11-11,30000

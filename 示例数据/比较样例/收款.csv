@@ -1,0 +1,5 @@
+payment_id,date,amount,kind
+O1,2026-10-10,90000,receipt
+O2,2026-10-11,10000,receipt
+N1,2026-11-10,80000,receipt
+N2,2026-11-11,30000,receipt
